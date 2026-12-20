@@ -1,6 +1,1 @@
-{
-  "versionCode": 35,
-  "versionName": "2.5.2",
-  "apkUrl": "https://novaiptv.cv/NovaIPTV_2.5.2.apk",
-  "notes": "إصلاح الإرسال للتلفزيون (DLNA): التطبيق دلوقتي بيوقف الجلسة القديمة قبل إرسال رابط جديد وبيحاول مرة تانية تلقائيًا لو التلفزيون رفض، مع عرض كود الخطأ كامل."
-}
+{"versionCode": 36, "versionName": "2.5.3", "apkUrl": "https://novaiptv.cv/NovaIPTV_2.5.3.apk", "notes": "NovaIPTV بقى CairoIPTV — نفس التطبيق والميزات بالاسم الجديد، وسيريالك شغال زي ما هو."}
