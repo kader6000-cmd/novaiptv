@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f7fb" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050f1d" />
+    <meta name="description" content="CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد: قنوات مباشرة وأفلام ومسلسلات، إرسال للتلفزيون، تحميل مجدول، ونسخ احتياطي على Google Drive. مجاني بسيرفر واحد ومشاهدة كاملة، وPro للتحميل وأكتر من سيرفر." />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="preload" as="image" href="../images/hero.webp" />
+    <link rel="canonical" href="https://novaiptv.cv/cairoiptv/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://novaiptv.cv/cairoiptv/" />
+    <meta property="og:title" content="CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد" />
+    <meta property="og:description" content="CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد: قنوات مباشرة وأفلام ومسلسلات، إرسال للتلفزيون، تحميل مجدول، ونسخ احتياطي على Google Drive. مجاني بسيرفر واحد ومشاهدة كاملة، وPro للتحميل وأكتر من سيرفر." />
+    <meta property="og:image" content="https://novaiptv.cv/cairoiptv/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CairoIPTV — قنواتك وأفلامك ومسلسلاتك في تطبيق واحد" />
+    <meta property="og:locale" content="ar_EG" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد" />
+    <meta name="twitter:description" content="CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد: قنوات مباشرة وأفلام ومسلسلات، إرسال للتلفزيون، تحميل مجدول، ونسخ احتياطي على Google Drive. مجاني بسيرفر واحد ومشاهدة كاملة، وPro للتحميل وأكتر من سيرفر." />
+    <meta name="twitter:image" content="https://novaiptv.cv/cairoiptv/og-image.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CairoIPTV","applicationCategory":"MultimediaApplication","operatingSystem":"Android","inLanguage":"ar","offers":[{"@type":"Offer","price":"0","priceCurrency":"EGP","description":"النسخة المجانية — سيرفر واحد ومشاهدة كاملة"},{"@type":"Offer","price":"100","priceCurrency":"EGP","description":"Pro سنوي"},{"@type":"Offer","price":"300","priceCurrency":"EGP","description":"Pro مدى الحياة"}],"url":"https://novaiptv.cv/","description":"CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد: قنوات مباشرة وأفلام ومسلسلات، إرسال للتلفزيون، تحميل مجدول، ونسخ احتياطي على Google Drive. مجاني بسيرفر واحد ومشاهدة كاملة، وPro للتحميل وأكتر من سيرفر."}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>CairoIPTV للمشاهدة والتحميل — مشغّل IPTV لأندرويد</title>
+    <style>
+      :root {
+        --bg: #f2f7fb;
+        --bg-soft: #e7f0f7;
+        --card: #ffffff;
+        --card-line: #d5e3ee;
+        --ink: #0b2237;
+        --ink-soft: #42617c;
+        --cyan: #02708f;
+        --cyan-strong: #056b8c;
+        --cyan-tint: #e0f4fb;
+        --gold: #b97e10;
+        --gold-tint: #fdf3dd;
+        --green: #0f7a3d;
+        --green-strong: #0c6533;
+        --hero-bg: #06182e;
+        --hero-ink: #eaf6fd;
+        --hero-soft: #a9c8dd;
+        --shadow: 0 1px 2px rgba(8, 47, 73, .05), 0 8px 24px rgba(8, 47, 73, .06);
+        --ease: cubic-bezier(.22, 1, .36, 1);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #050f1d;
+          --bg-soft: #081a2e;
+          --card: #0a1c31;
+          --card-line: #17334f;
+          --ink: #eaf6fd;
+          --ink-soft: #a9c8dd;
+          --cyan: #22d3ee;
+          --cyan-strong: #38e0fa;
+          --cyan-tint: #0b2a3f;
+          --gold: #fbbf24;
+          --gold-tint: #2b2110;
+          --hero-bg: #04101f;
+          --shadow: none;
+        }
+      }
+      * { box-sizing: border-box; }
+      h1, h2, h3 { text-wrap: balance; line-height: 1.35; }
+      .price .amt, .hero-meta b { font-variant-numeric: tabular-nums; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Readex Pro", "Segoe UI", Tahoma, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], select, summary, a.btn, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      img { max-width: 100%; display: block; }
+      a { color: var(--cyan-strong); }
+      :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; border-radius: 4px; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--card-line);
+      }
+      .nav-in { display: flex; align-items: center; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
+      .brand {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none;
+      }
+      .brand svg { color: var(--cyan); flex: none; }
+      .brand span { color: var(--cyan); }
+      .nav-links { display: flex; gap: 4px; margin-inline-start: auto; flex-wrap: wrap; }
+      .nav-links a {
+        color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: .95rem;
+        padding: 8px 12px; border-radius: 8px; display: inline-flex; align-items: center; min-height: 2.25rem;
+        transition: color .15s var(--ease), background-color .15s var(--ease);
+      }
+      .nav-links a:hover { color: var(--ink); background: var(--bg-soft); }
+      @media (max-width: 640px) {
+        .nav-in { flex-wrap: wrap; gap: 8px; padding-bottom: 8px; }
+        .nav-links {
+          display: flex; order: 3; flex-basis: 100%; margin-inline-start: 0;
+          flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+        }
+        .nav-links::-webkit-scrollbar { display: none; }
+        .nav-links a { white-space: nowrap; }
+        .nav .btn { white-space: nowrap; }
+      }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-weight: 600; font-size: 1rem; text-decoration: none; border-radius: 12px;
+        padding: 12px 24px; border: 1px solid transparent; cursor: pointer;
+        transition: background-color .15s var(--ease), border-color .15s var(--ease), transform .15s var(--ease);
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-cyan {
+        background: var(--cyan); color: #ffffff;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 1px 2px rgba(2, 20, 36, .18);
+      }
+      .btn-cyan:hover { background: var(--cyan-strong); }
+      @media (prefers-color-scheme: dark) { .btn-cyan { color: #03222e; } }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--card-line); }
+      .btn-ghost:hover { background: var(--bg-soft); }
+      .btn-wa { background: var(--green); color: #ffffff; }
+      .btn-wa:hover { background: var(--green-strong); }
+      .btn-sm { padding: 8px 16px; font-size: .92rem; border-radius: 10px; }
+      .btn svg { flex: none; }
+
+      /* ---------- hero ---------- */
+      .hero { background: var(--hero-bg); color: var(--hero-ink); overflow: hidden; }
+      .hero-in { padding: 64px 0 0; text-align: center; }
+      .hero h1 { font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 700; margin: 0 0 8px; line-height: 1.2; }
+      .hero h1 .accent { color: #22d3ee; }
+      .hero .tag { font-size: clamp(1.25rem, 3vw, 1.625rem); font-weight: 600; color: #ffffff; margin: 0 0 12px; line-height: 1.45; }
+      .hero .sub { color: var(--hero-soft); max-width: 640px; margin: 0 auto 32px; font-size: 1.0625rem; }
+      .hero-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+      .dl-note {
+        max-width: 640px; margin: 0 auto 12px; background: transparent;
+        border: 0; border-inline-start: 3px solid #fbbf24; color: var(--hero-soft);
+        border-radius: 0; padding: 8px 16px; font-weight: 500; font-size: .92rem; line-height: 1.7;
+        display: flex; gap: 12px; align-items: flex-start; text-align: start;
+      }
+      .dl-note svg { flex: none; margin-top: 4px; color: #fbbf24; }
+      .dl-note b { color: #ffffff; font-weight: 600; }
+      .dl-alt { text-align: center; font-size: .92rem; color: var(--hero-soft); margin: 0 0 24px; }
+      .dl-alt a { color: #22d3ee; font-weight: 600; }
+      .hero .btn-ghost { color: var(--hero-ink); border-color: #2b4d6e; }
+      .hero .btn-ghost:hover { background: rgba(255, 255, 255, .06); }
+      .hero-meta { color: var(--hero-soft); font-size: .95rem; margin: 0 0 40px; }
+      .hero-meta b { color: #ffffff; font-weight: 600; }
+      .hero-img { max-width: 980px; margin: 0 auto; }
+      .hero-img img { width: 100%; height: auto; border-radius: 16px 16px 0 0; }
+      @media (max-width: 640px) { .hero-in { padding-top: 48px; } }
+
+      /* ---------- sections ---------- */
+      section { padding: 80px 0; }
+      section.alt { background: var(--bg-soft); }
+      .sec-head { text-align: center; max-width: 680px; margin: 0 auto 48px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 4vw, 2.25rem); font-weight: 700; margin: 0 0 8px; }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+      @media (max-width: 640px) { section { padding: 56px 0; } }
+
+      /* features */
+      .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+      .feat {
+        background: var(--card); border: 1px solid var(--card-line); border-radius: 16px;
+        padding: 24px; box-shadow: var(--shadow);
+      }
+      .feat .ic {
+        width: 48px; height: 48px; border-radius: 12px; background: var(--bg-soft);
+        display: flex; align-items: center; justify-content: center; margin-bottom: 16px; color: var(--ink-soft);
+      }
+      .feat h3 { margin: 0 0 8px; font-size: 1.125rem; font-weight: 600; }
+      .feat p { margin: 0; color: var(--ink-soft); font-size: .97rem; }
+
+      /* screens walkthrough */
+      .screen {
+        display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: center;
+        padding: 40px 0; border-bottom: 1px solid var(--card-line);
+      }
+      .screen:last-child { border-bottom: 0; }
+      .screen.flip .shot, .screen.flip .shot-duo { order: 2; }
+      .screen h3 { font-size: 1.375rem; font-weight: 700; margin: 0 0 8px; }
+      .screen h3 .num { color: var(--cyan-strong); font-size: .95rem; font-weight: 600; display: block; margin-bottom: 4px; }
+      .screen p { color: var(--ink-soft); margin: 0 0 12px; }
+      .screen ul { margin: 0; padding-inline-start: 20px; color: var(--ink-soft); }
+      .screen ul li { margin-bottom: 4px; }
+      .screen ul li::marker { color: var(--ink-soft); }
+      @media (max-width: 760px) {
+        .screen { grid-template-columns: 1fr; gap: 24px; padding: 32px 0; }
+        .screen.flip .shot, .screen.flip .shot-duo { order: 0; }
+      }
+
+      /* real app screenshots */
+      .shot { width: 270px; max-width: 78vw; margin-inline: auto; }
+      .shot img {
+        width: 100%; height: auto; border-radius: 24px; border: 3px solid #1d3a56;
+        box-shadow: 0 16px 40px rgba(2, 20, 36, .28);
+      }
+      .shot-duo { display: flex; gap: 12px; width: 300px; max-width: 88vw; margin-inline: auto; align-items: flex-start; }
+      .shot-duo img {
+        flex: 1 1 0; min-width: 0; width: 100%; height: auto; border-radius: 20px;
+        border: 3px solid #1d3a56; box-shadow: 0 12px 32px rgba(2, 20, 36, .24);
+      }
+
+      /* pricing */
+      .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); gap: 20px; justify-content: center; }
+      .price {
+        background: var(--card); border: 1px solid var(--card-line); border-radius: 16px;
+        padding: 32px 24px; text-align: center; box-shadow: var(--shadow);
+      }
+      .price.best { border: 1.5px solid var(--cyan); }
+      .price h3 { margin: 0 0 8px; font-size: 1.2rem; font-weight: 600; }
+      .price .amt { font-size: 2.5rem; font-weight: 700; line-height: 1.2; }
+      .price .amt small { font-size: 1rem; font-weight: 500; color: var(--ink-soft); }
+      .price .per { color: var(--ink-soft); margin-bottom: 20px; }
+      .price ul { list-style: none; margin: 0 0 24px; padding: 0; text-align: start; color: var(--ink-soft); }
+      .price ul li { padding: 6px 0; display: flex; gap: 8px; align-items: baseline; }
+      .price ul li svg { flex: none; transform: translateY(2px); color: var(--cyan-strong); }
+      .trial-note {
+        max-width: 680px; margin: 32px auto 0; text-align: center; background: var(--card);
+        border: 1px solid var(--card-line); border-inline-start: 3px solid var(--gold);
+        color: var(--ink); border-radius: 12px; padding: 16px 20px; font-weight: 500;
+      }
+
+      /* steps */
+      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; counter-reset: step; }
+      .step { background: var(--card); border: 1px solid var(--card-line); border-radius: 16px; padding: 24px; box-shadow: var(--shadow); }
+      .step .n {
+        width: 40px; height: 40px; border-radius: 50%; background: var(--cyan-tint); color: var(--cyan-strong);
+        font-weight: 700; font-size: 1.125rem; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
+      }
+      .step h3 { margin: 0 0 8px; font-size: 1.0625rem; font-weight: 600; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: .96rem; }
+      .pay-box { text-align: center; margin-top: 40px; }
+      .pay-box .addr {
+        display: inline-flex; align-items: center; gap: 12px; background: var(--card); border: 1px dashed var(--cyan);
+        border-radius: 12px; padding: 8px 16px; font-weight: 600; direction: ltr; margin-bottom: 20px;
+      }
+      .pay-box .addr button {
+        background: var(--cyan-tint); color: var(--cyan-strong); border: 0; border-radius: 8px;
+        font-family: inherit; font-weight: 600; padding: 4px 12px; cursor: pointer; font-size: .85rem;
+        transition: background-color .15s var(--ease);
+      }
+      .pay-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+      /* faq */
+      .faq { max-width: 780px; margin: 0 auto; }
+      details {
+        background: var(--card); border: 1px solid var(--card-line); border-radius: 12px;
+        margin-bottom: 12px; padding: 4px 20px;
+      }
+      summary { font-weight: 600; cursor: pointer; padding: 12px 0; list-style: none; display: flex; align-items: center; gap: 8px; }
+      summary::-webkit-details-marker { display: none; }
+      summary::after { content: "+"; margin-inline-start: auto; color: var(--ink-soft); font-size: 1.25rem; font-weight: 600; }
+      details[open] summary::after { content: "−"; }
+      details p { color: var(--ink-soft); margin: 0 0 16px; }
+
+      /* final cta + footer */
+      .final { background: var(--hero-bg); color: var(--hero-ink); text-align: center; }
+      .final h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; margin: 0 0 12px; }
+      .final p { color: var(--hero-soft); margin: 0 auto 32px; max-width: 560px; }
+      footer { padding: 32px 0 40px; text-align: center; color: var(--ink-soft); font-size: .92rem; }
+      footer .dev b { color: var(--ink); font-weight: 600; }
+      .honest {
+        max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--card-line);
+        border-radius: 12px; padding: 20px 24px; color: var(--ink-soft); text-align: center;
+      }
+      .honest b { color: var(--ink); font-weight: 600; }
+
+      /* mobile sticky download bar */
+      .mobile-sticky-dl { display: none; }
+      @media (max-width: 640px) {
+        .mobile-sticky-dl {
+          display: flex; align-items: center; justify-content: space-between; gap: 12px;
+          position: fixed; bottom: 0; inset-inline: 0; z-index: 60;
+          padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+          background: color-mix(in srgb, var(--hero-bg) 92%, transparent);
+          backdrop-filter: blur(12px);
+          border-top: 1px solid #2b4d6e;
+          color: #ffffff;
+          transform: translateY(110%);
+          transition: transform .25s var(--ease);
+        }
+        .mobile-sticky-dl.show { transform: translateY(0); }
+        .mobile-sticky-dl b { display: block; font-size: .95rem; font-weight: 600; line-height: 1.4; }
+        .mobile-sticky-dl span { font-size: .85rem; color: var(--hero-soft); }
+        .mobile-sticky-dl .btn { flex: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="#top"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Nova<span>IPTV</span></a>
+        <nav class="nav-links">
+          <a href="#features">المميزات</a>
+          <a href="#screens">شرح الصفحات</a>
+          <a href="#pricing">الأسعار</a>
+          <a href="#how">طريقة الشراء</a>
+          <a href="#faq">أسئلة شائعة</a>
+        </nav>
+        <a class="btn btn-cyan btn-sm" href="CairoIPTV_1.0.1.apk">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+          تحميل التطبيق
+        </a>
+      </div>
+    </header>
+
+    <div class="hero" id="top">
+      <div class="wrap hero-in">
+        <h1>Cairo<span class="accent">IPTV</span></h1>
+        <p class="tag">قنواتك وأفلامك ومسلسلاتك في تطبيق واحد</p>
+        <p class="sub">مشغّل IPTV لأندرويد بيجمع سيرفرك كله في واجهة عربية سهلة: بث مباشر، أفلام، مسلسلات، إرسال للتلفزيون، وتحميل مجدول — من غير تعقيد. <b>CairoIPTV مشغّل فقط: لا يبيع اشتراكات قنوات ولا يوفر أي محتوى</b> — الاشتراك والمحتوى من مزوّد الخدمة الخاص بك.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-cyan" href="CairoIPTV_1.0.1.apk">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+            حمّل التطبيق الآن
+          </a>
+          <a class="btn btn-ghost" href="#how">إزاي أشتري وأفعّل؟</a>
+        </div>
+        <div class="dl-note" role="note">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <span><b>تنبيه مهم:</b> التحميل لا يعمل داخل متصفح فيسبوك. لو فتحت الصفحة دي من فيسبوك، دوس على النقاط <b>(…)</b> اللي فوق واختار <b>«فتح في كروم»</b>، وبعدين حمّل التطبيق من متصفح كروم.</span>
+        </div>
+        <p class="dl-alt">لو التحميل مشتغلش، <a href="CairoIPTV_1.0.1.apk">جرّب التحميل المباشر تاني</a></p>
+        <p class="hero-meta">الإصدار <b>1.0.1</b> · أندرويد <b>7 فأحدث</b> · <b>مجاني</b> بسيرفر واحد · Pro يبدأ من <b>100 جنيه / سنة</b></p>
+      </div>
+      <div class="wrap hero-img">
+        <img src="../images/hero.webp" alt="رسم توضيحي: تلفزيون يعرض مكتبة أفلام وبثًّا مباشرًا بينما يرسل الهاتف المحتوى إليه" width="2048" height="1152" />
+      </div>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>ليه CairoIPTV؟</h2>
+          <p>كل اللي تحتاجه عشان تتفرج براحتك — من أول إضافة السيرفر لحد ما تبعت الصورة للتلفزيون.</p>
+        </div>
+        <div class="feat-grid">
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h3>بث مباشر وأفلام ومسلسلات</h3>
+            <p>ضيف سيرفرك Xtream أو رابط M3U، وهتلاقي القنوات مصنّفة ومعاها دليل البرامج (EPG)، والأفلام والمسلسلات ببوسترات وحلقات منظمة.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><circle cx="2" cy="2" r="0" fill="currentColor"/><path d="M2 20h.01"/></svg></div>
+            <h3>الإرسال للتلفزيون</h3>
+            <p>ابعث اللي بتتفرج عليه لشاشة التلفزيون بضغطة واحدة عن طريق DLNA أو Chromecast، وكمل تحكم من موبايلك.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg></div>
+            <h3>تحميل وجدولة تحميل</h3>
+            <p>نزّل الأفلام والحلقات على جهازك، أو حدّد معاد والتطبيق ينزّل لوحده — من صفحة المشغّل أو من أي بطاقة محتوى.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 14 9-14 9V3z"/></svg></div>
+            <h3>أكمل المشاهدة</h3>
+            <p>التطبيق بيحفظ مكانك في كل فيلم وحلقة، وصف «أكمل المشاهدة» في الرئيسية بيرجعك لنفس اللحظة بالظبط.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3>بحث شامل</h3>
+            <p>دوّر مرة واحدة وهتلاقي النتائج من القنوات والأفلام والمسلسلات مع بعض — من غير ما تلف بين الصفحات.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 1.5A4 4 0 0 0 7 19h10.5z"/><path d="M12 12v9"/><path d="m8 17 4-4 4 4"/></svg></div>
+            <h3>نسخ احتياطي على Google Drive</h3>
+            <p>سجّل بحساب جوجل واحفظ سيرفراتك وإعداداتك نسخة احتياطية على Drive، واسترجعها على أي جهاز في أي وقت.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3>مؤقّت نوم وتشغيل في الخلفية</h3>
+            <p>حدّد 15 أو 30 أو 60 أو 90 دقيقة والتطبيق يقفل لوحده، أو كمل سماع في الخلفية وانت بتستخدم موبايلك.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.2" fill="currentColor"/><circle cx="17.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="8.5" cy="7.5" r="1.2" fill="currentColor"/><circle cx="6.5" cy="12.5" r="1.2" fill="currentColor"/><path d="M12 2a10 10 0 1 0 0 20 1.7 1.7 0 0 0 1.2-2.9 1.7 1.7 0 0 1 1.2-2.9H17a5 5 0 0 0 5-5c0-4.9-4.5-9.1-10-9.1z"/></svg></div>
+            <h3>ثيمات واختبار سرعة</h3>
+            <p>غيّر لون الواجهة بين 5 ألوان على ذوقك، واختبر سرعة سيرفراتك والتطبيق يعلّم لك على الأسرع.</p>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+            <h3>إدارة وتعديل السيرفرات</h3>
+            <p>ضيف أكتر من سيرفر وعدّل بيانات أي سيرفر — الرابط أو الاسم أو كلمة المرور — من غير ما تحذفه، والمفضلة وسجل المشاهدة محفوظين. وقبل الحفظ تقدر تفحص الاتصال بالسيرفر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="screens">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>جولة في صفحات التطبيق</h2>
+          <p>كل صفحة في CairoIPTV وليها شغلها — دي جولة سريعة بلقطات حقيقية من التطبيق نفسه، عشان تبقى عارف هتلاقي إيه فين.</p>
+        </div>
+
+        <div class="screen">
+          <div class="shot">
+            <img src="../images/screen-home.webp?v=2" alt="لقطة شاشة من الصفحة الرئيسية في تطبيق CairoIPTV: أهم القنوات المباشرة وأحدث الأفلام والمسلسلات من السيرفر" width="620" height="1204" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 01</span>الرئيسية</h3>
+            <p>أول ما تفتح التطبيق هتلاقي كل حاجة قدامك: صف «أكمل المشاهدة» بيرجعك للي كنت بتتفرج عليه من نفس اللحظة، وتحته أحدث الأفلام والمسلسلات اللي اتضافت لسيرفرك.</p>
+            <ul>
+              <li>أكمل المشاهدة مع شريط تقدّم لكل عنوان</li>
+              <li>أحدث الإضافات من سيرفرك على طول</li>
+              <li>تنقّل سريع للبث المباشر والأفلام والمسلسلات</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen flip">
+          <div class="shot">
+            <img src="../images/screen-live.webp?v=2" alt="لقطة شاشة من صفحة البث المباشر في تطبيق CairoIPTV: قنوات رياضية مباشرة مصنّفة مع شريط بحث عن القنوات" width="620" height="1204" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 02</span>البث المباشر</h3>
+            <p>قنوات سيرفرك مرتبة في تصنيفات (رياضة، أخبار، أفلام، أطفال…) ومع كل قناة دليل البرامج EPG بيقولك اللي شغال دلوقتي واللي جاي بعده.</p>
+            <ul>
+              <li>تصنيفات واضحة توصلك لقناتك بسرعة</li>
+              <li>دليل برامج EPG لكل قناة</li>
+              <li>زرار جدولة تحميل على بطاقة أي قناة</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen">
+          <div class="shot">
+            <img src="../images/screen-movies.webp?v=2" alt="لقطة شاشة من صفحة الأفلام في تطبيق CairoIPTV: بوسترات أفلام بتقييماتها وتصنيفات مثل المضاف حديثًا وتصوير سينما وأفلام مصرية، مع أزرار تحميل وجدولة على كل بوستر" width="620" height="1204" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 03</span>الأفلام</h3>
+            <p>مكتبة أفلام سيرفرك ببوسترات وتقييمات وتصنيفات جاهزة — المضاف حديثًا، تصوير سينما، أفلام مصرية وغيرها — وبحث سريع يوصلك لأي فيلم. على كل بوستر زرار تحميل وزرار جدولة تحميل.</p>
+            <ul>
+              <li>بوسترات وتقييمات وتصنيفات واضحة</li>
+              <li>بحث فوري داخل مكتبة الأفلام</li>
+              <li>تحميل أو جدولة تحميل من نفس البطاقة</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen flip">
+          <div class="shot">
+            <img src="../images/screen-series.webp?v=2" alt="لقطة شاشة من صفحة المسلسلات في تطبيق CairoIPTV: بوسترات مسلسلات عربية وتركية مع تصنيفات وبحث عن مسلسل" width="620" height="1204" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 04</span>المسلسلات</h3>
+            <p>المسلسلات مرتبة في تصنيفات — عربي يعرض الآن، تركي مدبلج وغيرها — وبضغطة على أي مسلسل تفتح تفاصيله وحلقاته مرتبة موسم وموسم.</p>
+            <ul>
+              <li>تصنيفات عربي وتركي وأجنبي</li>
+              <li>بحث سريع عن أي مسلسل</li>
+              <li>قلب المفضلة على كل بوستر</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen">
+          <div class="shot-duo">
+            <img src="../images/screen-servers.webp?v=2" alt="لقطة شاشة من صفحة إدارة السيرفرات في تطبيق CairoIPTV: قائمة السيرفرات المحفوظة مع السيرفر النشط حاليًا وأزرار التعديل والحذف واختبار سرعة السيرفرات" width="620" height="1204" loading="lazy" />
+            <img src="../images/screen-add-server.webp?v=2" alt="لقطة شاشة من نافذة إضافة سيرفر جديد في تطبيق CairoIPTV: اختيار نوع السيرفر Xtream أو M3U أو Stalker وحقول الاسم والرابط واسم المستخدم وكلمة المرور وفحص الاتصال قبل الحفظ" width="620" height="1204" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 05</span>إدارة السيرفرات</h3>
+            <p>ضيف سيرفرك Xtream أو رابط M3U أو Stalker في ثواني، وافحص الاتصال قبل الحفظ. ولو عندك أكتر من سيرفر، بدّل بينهم بضغطة، عدّل بيانات أي سيرفر، واختبر سرعتهم كلهم مرة واحدة.</p>
+            <ul>
+              <li>إضافة Xtream وM3U وStalker مع فحص الاتصال قبل الحفظ</li>
+              <li>تعديل بيانات السيرفر وحذفه من نفس الصفحة</li>
+              <li>اختبار سرعة كل السيرفرات واختيار الأسرع</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen flip">
+          <div class="shot">
+            <img src="../images/screen-downloads.webp?v=2" alt="لقطة شاشة من صفحة التحميلات في تطبيق CairoIPTV: مساحة التحميلات المستخدمة وحلقات مكتملة التحميل جاهزة للتشغيل أو الحذف" width="620" height="1050" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 06</span>التحميلات والجدولة</h3>
+            <p>كل تحميلاتك في مكان واحد: مساحة التحميلات المستخدمة قدامك، وكل عنوان خلّص تحميله تقدر تشغّله فورًا أو تحذفه. والتحميلات اللي جدولتها من أي صفحة في التطبيق بتبدأ لوحدها في معادها.</p>
+            <ul>
+              <li>متابعة تقدّم كل تحميل لحظة بلحظة</li>
+              <li>جدولة تحميل من المشغّل أو من أي بطاقة محتوى</li>
+              <li>مشاهدة أوفلاين بعد اكتمال التحميل</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="screen">
+          <div class="shot-duo">
+            <img src="../images/screen-settings-1.webp?v=2" alt="لقطة شاشة من صفحة الإعدادات في تطبيق CairoIPTV: مسار حفظ التحميلات، تسريع التحميل، التحميل عبر Wi-Fi والترجمة، الرقابة الأبوية بقفل PIN، النسخ الاحتياطي والاستعادة، والأمان والخصوصية" width="620" height="1114" loading="lazy" />
+            <img src="../images/screen-settings-2.webp?v=2" alt="لقطة شاشة من صفحة الإعدادات في تطبيق CairoIPTV: الكاست والبروفايلات والجدولة، حساب جوجل والمزامنة، لغة التطبيق، المظهر والسمات، ومسار حفظ التحميلات" width="620" height="899" loading="lazy" />
+          </div>
+          <div>
+            <h3><span class="num">الصفحة 07</span>الإعدادات والتفعيل</h3>
+            <p>من الإعدادات تدير سيرفراتك، تغيّر لون الواجهة، تربط حساب جوجل للنسخ الاحتياطي، وتختبر سرعة السيرفرات. وفيها كمان صفحة «التفعيل والاشتراك» اللي منها تعرف حالتك (مجاني أو Pro) وتفعّل اشتراكك بالسيريال.</p>
+            <ul>
+              <li>إضافة سيرفر Xtream أو رابط M3U</li>
+              <li>نسخ احتياطي واسترجاع من Google Drive</li>
+              <li>حالة الاشتراك والتفعيل بالسيريال</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>الأسعار</h2>
+          <p>التطبيق مجاني بسيرفر واحد ومشاهدة كاملة. ولو عايز أكتر من سيرفر والتحميل والإرسال للتلفزيون والنسخ الاحتياطي، رقّي إلى Pro — والسيريال بيشتغل على جهاز واحد.</p>
+        </div>
+        <div class="price-grid">
+          <div class="price">
+            <h3>سنوي</h3>
+            <div class="amt">100 <small>جنيه</small></div>
+            <div class="per">لمدة سنة كاملة من يوم التفعيل</div>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>أكتر من سيرفر + تحميل + إرسال للتلفزيون</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تفعيل على جهاز واحد</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>دعم ومساعدة عبر واتساب</li>
+            </ul>
+            <a class="btn btn-ghost" href="#how" style="width:100%">رقّي إلى Pro</a>
+          </div>
+          <div class="price best">
+            <h3>مدى الحياة</h3>
+            <div class="amt">300 <small>جنيه</small></div>
+            <div class="per">دفعة واحدة — من غير تجديد، والأوفر على المدى الطويل</div>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>أكتر من سيرفر + تحميل + إرسال للتلفزيون</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>تفعيل على جهاز واحد</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>دعم ومساعدة عبر واتساب</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>مش هتدفع تاني أبدًا</li>
+            </ul>
+            <a class="btn btn-cyan" href="#how" style="width:100%">رقّي إلى Pro</a>
+          </div>
+        </div>
+        <div class="trial-note">أول 7 أيام تجربة Pro مجانية بكل المميزات — وبعدها التطبيق بيكمل مجاني بسيرفر واحد ومشاهدة كاملة، من غير ما يقفل عليك.</div>
+      </div>
+    </section>
+
+    <section class="alt" id="how">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>طريقة الشراء والتفعيل</h2>
+          <p>أربع خطوات بسيطة، ونفس الخطوات هتلاقيها مكتوبة جوه التطبيق في صفحة «التفعيل والاشتراك».</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <h3>انسخ كود جهازك</h3>
+            <p>افتح التطبيق ← الإعدادات ← «التفعيل والاشتراك»، ودوس على كود الجهاز عشان تنسخه.</p>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <h3>ادفع عبر انستاباي</h3>
+            <p>ادفع 100 جنيه (سنوي) أو 300 جنيه (مدى الحياة) من زرار الدفع تحت، أو يدوي على عنوان انستاباي اللي تحت.</p>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <h3>ابعت الإثبات على واتساب</h3>
+            <p>ابعت سكرين شوت من عملية الدفع + كود جهازك على واتساب، وهيوصلك السيريال الخاص بجهازك.</p>
+          </div>
+          <div class="step">
+            <div class="n">4</div>
+            <h3>فعّل بالسيريال</h3>
+            <p>اكتب السيريال اللي وصلك في صفحة «التفعيل والاشتراك» ودوس تفعيل — التطبيق هيفتح معاك على طول.</p>
+          </div>
+        </div>
+        <div class="pay-box">
+          <div>
+            <span class="addr"><span id="ipa">kader6000@instapay</span><button type="button" id="copyIpa">نسخ العنوان</button></span>
+          </div>
+          <div class="pay-ctas">
+            <a class="btn btn-cyan" href="https://ipn.eg/S/kader6000/instapay/3thvsk" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              ادفع عبر انستاباي
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/qr/CGSSTUMSYQCEJ1" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+              تواصل واتساب — ابعت سكرين شوت الدفع + كود جهازك
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>أسئلة شائعة</h2>
+          <p>الحاجات اللي بتتسأل على طول — ولو عندك سؤال تاني كلمنا واتساب.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>التطبيق بييجي معاه اشتراك قنوات؟</summary>
+            <p>لا — CairoIPTV مشغّل (Player) فقط، ومش بيبيع ولا بيوفّر أي اشتراكات أو محتوى. انت بتضيف اشتراك الـ IPTV الخاص بيك (بيانات سيرفر Xtream أو رابط M3U) والتطبيق بيشغّلهولك بواجهة منظمة وسريعة.</p>
+          </details>
+          <details>
+            <summary>إزاي أضيف السيرفر بتاعي؟</summary>
+            <p>من الإعدادات ← السيرفرات ← إضافة: إما بيانات سيرفر Xtream (الرابط واليوزر والباسورد)، أو رابط M3U. ولو رابط الـ M3U بتاعك من نوع get.php بتاع Xtream، التطبيق هيتعرف عليه ويحفظه كسيرفر Xtream عشان التصنيفات ودليل البرامج يشتغلوا.</p>
+          </details>
+          <details>
+            <summary>إيه الفرق بين المجاني وPro؟</summary>
+            <p>المجاني: سيرفر واحد ومشاهدة كاملة (مباشر وأفلام ومسلسلات ومفضلة وبحث) للأبد. Pro: أكتر من سيرفر، التحميل والتحميل المجدول، الإرسال للتلفزيون، والنسخ الاحتياطي. وأول 7 أيام من أول تشغيل بتكون تجربة Pro مجانية بكل المميزات، وبعدها التطبيق بينزل للمجاني من غير ما يقفل.</p>
+          </details>
+          <details>
+            <summary>السيريال بيشتغل على كام جهاز؟</summary>
+            <p>على جهاز واحد — السيريال بيتولّد مخصوص لكود جهازك وبيتربط بيه. لو غيّرت موبايلك كلمنا على واتساب وهنساعدك.</p>
+          </details>
+          <details>
+            <summary>أدفع إزاي؟</summary>
+            <p>عن طريق انستاباي: من زرار «ادفع عبر انستاباي» في صفحة الشراء فوق، أو يدوي على العنوان <bdi dir="ltr">kader6000@instapay</bdi>. بعد الدفع ابعت سكرين شوت + كود جهازك على واتساب وهيوصلك السيريال.</p>
+          </details>
+          <details>
+            <summary>بيشتغل على أجهزة إيه؟</summary>
+            <p>أي موبايل أو تابلت أندرويد بإصدار أندرويد 7 أو أحدث. والإرسال للتلفزيون بيشتغل على التلفزيونات اللي بتدعم DLNA (زي تلفزيونات LG webOS) أو أجهزة Chromecast.</p>
+          </details>
+          <details>
+            <summary>بياناتي وسيرفراتي في أمان؟</summary>
+            <p>سيرفراتك وإعداداتك بتتخزن على جهازك، والنسخة الاحتياطية بتترفع على حساب Google Drive الخاص بيك انت بس (مساحة التطبيق الخاصة)، ومحدش غيرك يقدر يوصلها.</p>
+          </details>
+        </div>
+        <div class="honest" style="margin-top:32px"><b>تنبيه سريع:</b> حمّل التطبيق دايمًا من زرار التحميل في الصفحة دي بس، عشان التطبيق بيرفض يشتغل لو اتعدّل أو اتوقّع بتوقيع غير توقيع المطوّر — دي حماية ليك قبل ما تكون للمطوّر.</div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <h2>جاهز تتفرج براحتك؟</h2>
+        <p>حمّل CairoIPTV وجرّبه مجانًا — سيرفر واحد ومشاهدة كاملة، وأول 7 أيام Pro بكل المميزات.</p>
+        <a class="btn btn-cyan" href="CairoIPTV_1.0.1.apk">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+          تحميل CairoIPTV للمشاهدة والتحميل — الإصدار 1.0.1
+        </a>
+        <p class="dl-alt" style="margin:16px 0 0">لو التحميل مشتغلش، <a href="CairoIPTV_1.0.1.apk">جرّب التحميل المباشر تاني</a> — ولو فاتح من فيسبوك، افتح الصفحة في كروم الأول من النقاط (…) ← «فتح في كروم».</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div class="dev">تطوير <b>Abdelkader Ahmed</b> — CairoIPTV للمشاهدة والتحميل، الإصدار 1.0.1 لأندرويد</div>
+        <div>التطبيق مشغّل IPTV فقط ولا يشمل أي اشتراكات أو محتوى.</div>
+      </div>
+    </footer>
+
+    <div class="mobile-sticky-dl" id="stickyDl">
+      <div>
+        <b>CairoIPTV 1.0.1</b>
+        <span>مجاني · بدون إعلانات</span>
+      </div>
+      <a class="btn btn-cyan btn-sm" href="CairoIPTV_1.0.1.apk">تحميل التطبيق</a>
+    </div>
+
+    <script>
+      (function () {
+        var bar = document.getElementById('stickyDl');
+        var hero = document.querySelector('.hero');
+        if (!bar || !hero || !('IntersectionObserver' in window)) return;
+        new IntersectionObserver(function (entries) {
+          bar.classList.toggle('show', !entries[0].isIntersecting);
+        }, { threshold: 0 }).observe(hero);
+      })();
+      document.getElementById('copyIpa').addEventListener('click', function () {
+        var btn = this;
+        var text = document.getElementById('ipa').textContent.trim();
+        function done() {
+          btn.textContent = 'اتنسخ ✓';
+          setTimeout(function () { btn.textContent = 'نسخ العنوان'; }, 2000);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+        } else { fallback(); }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      });
+    </script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "146087b5ac8d4362a1d5cf1fa25690b2"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
